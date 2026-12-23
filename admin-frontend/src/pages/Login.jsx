@@ -77,7 +77,7 @@ const Login = () => {
                 value={emailOrUsername}
                 onChange={(e) => setEmailOrUsername(e.target.value)}
                 className="w-full bg-zinc-950 border border-zinc-800 focus:border-violet-500 focus:outline-none rounded-xl pl-10 pr-4 py-3 text-sm text-zinc-100 placeholder-zinc-600 transition"
-                placeholder="admin@cms.com"
+                placeholder="Editor username"
                 autoComplete="username"
               />
             </div>
@@ -116,10 +116,9 @@ const Login = () => {
           </button>
         </form>
 
-        {/* Demo Credentials Notice */}
+        {/* Editor access */}
         <div className="mt-8 pt-6 border-t border-zinc-800 text-center text-xs text-zinc-500">
-          <p>Demo credentials seeded automatically:</p>
-          <p className="mt-1 font-mono text-[11px] text-zinc-400">admin@cms.com / adminpassword123</p>
+          <p>Editor access only. Contact the site owner if you need help signing in.</p>
         </div>
 
       </div>
